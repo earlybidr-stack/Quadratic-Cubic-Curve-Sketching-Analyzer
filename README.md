@@ -67,4 +67,4 @@ In compliance with course policy, AI assistance (Gemini) was used for the follow
 - **Debugging & Documentation:** Identifying a NetBeans compilation error caused by extra pasted text (`\u2014`) outside class braces, organizing test cases, and drafting this `README.md`.
 
 ### How Formulas Were Verified
-I reviewed the derivatives, discriminant expressions, vertex formula, inflection formula, and Second Derivative Test against Calculus 1 notes and hand-solved every test polynomial listed in the verification log above before comparing them against the program's console output. *(Update this sentence if you also cross-checked with Desmos, GeoGebra, or a scientific calculator.)*
+I reviewed the derivatives, discriminant expressions, vertex formula, inflection formula, and Second Derivative Test against Calculus 1 notes and hand-solved every test polynomial listed in the verification log above before comparing them against the program's console output. 
